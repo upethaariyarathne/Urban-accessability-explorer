@@ -2,7 +2,7 @@
 
 An interactive web-based GIS application that models multi-modal travel-time catchments (isochrones) and evaluates spatial accessibility to essential healthcare infrastructure.
 
-Live Demo: [Insert Your GitHub Pages Link Here]
+Live Demo: (https://upethaariyarathne.github.io/Urban-accessability-explorer/)
 
 ---
 
